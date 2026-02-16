@@ -14,7 +14,7 @@
 
 ```javascript
 const paell = {
-    location: "Surabaya, Indonesia 🇮🇩",
+    location: "Jakarta, Indonesia 🇮🇩",
     role: "Full Stack Developer",
     code: ["JavaScript", "Python", "Java", "PHP", "TypeScript"],
     technologies: {
@@ -79,16 +79,6 @@ const paell = {
 
 ---
 
-### 🏆 GitHub Trophies
-
-<div align="center">
-  
-<img src="https://github-profile-trophy.vercel.app/?username=Paell-stunY&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies"/>
-
-</div>
-
----
-
 ### 📈 Contribution Graph
 
 <div align="center">
@@ -116,7 +106,7 @@ const paell = {
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin-username)
 [![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/your-twitter-handle)
 [![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/your-instagram-username)
-[![Email](https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@gmail.com)
+[![Email](https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabruel555@gmail.com)
 [![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio.com)
 
 </div>
@@ -129,8 +119,8 @@ const paell = {
 
 I'm currently open to full-time, contract, or freelance opportunities in web development.
 
-**📧 Email:** your.email@gmail.com  
-**📍 Location:** Surabaya, Indonesia
+**📧 Email:** gabruel555@gmail.com  
+**📍 Location:** Jakarta, Indonesia
 
 ---
 
